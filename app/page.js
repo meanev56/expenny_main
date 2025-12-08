@@ -1,9 +1,8 @@
-import React from 'react'
+import Hero from "@/components/Hero";
 
-const page = () => {
+
+export default function Home() {
   return (
-    <div>page</div>
-  )
+    <Hero />
+  );
 }
-
-export default page
