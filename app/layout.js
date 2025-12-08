@@ -1,6 +1,7 @@
 import "./globals.css";
 import "./fanta.css"
 import Link from "next/link";
+import GoTo from "@/components/GoTo";
 
 
 export const metadata = {
@@ -17,6 +18,7 @@ export default function RootLayout({ children }) {
         </Link>
         <p>The Subscription Tracker</p>
       </div>
+      <GoTo />
     </header>
   )
 
